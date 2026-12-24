@@ -1,0 +1,15 @@
+module Components
+singleton Color 1.0 Color.qml
+singleton Value 1.0 Value.qml
+singleton PanelTransition 1.0 PanelTransition.qml
+Circle 1.0 Circle.qml
+Panel 1.0 Panel.qml
+PanelContainer 1.0 PanelContainer.qml
+RoundPanel 1.0 RoundPanel.qml
+Clock 1.0 Clock.qml
+Pendulum 1.0 Pendulum.qml
+SevenSegmentDisplay 1.0 SevenSegmentDisplay.qml
+RoundProgressBar 1.0 RoundProgressBar.qml
+RoundImage 1.0 RoundImage.qml
+RingMenu 1.0 RingMenu.qml
+NotificationOverlay 1.0 NotificationOverlay.qml

@@ -1,0 +1,17 @@
+module Panels
+ClockPanel 1.0 ClockPanel.qml
+SevenSegmentPanel 1.0 SevenSegmentPanel.qml
+CountdownPanel 1.0 CountdownPanel.qml
+CanaryPanel 1.0 CanaryPanel.qml
+EnvironmentPanel 1.0 EnvironmentPanel.qml
+DateFramePanel 1.0 DateFramePanel.qml
+PhotoFramePanel 1.0 PhotoFramePanel.qml
+RoundProgressBarPanel 1.0 RoundProgressBarPanel.qml
+SetupPanel 1.0 SetupPanel.qml
+DebugPanel 1.0 DebugPanel.qml
+LowerMenuOverlay 1.0 LowerMenuOverlay.qml
+WatchfacesPanel 1.0 WatchfacesPanel.qml
+PendulumPanel 1.0 PendulumPanel.qml
+UpperMenuOverlay 1.0 UpperMenuOverlay.qml
+UpperMainPanel 1.0 UpperMainPanel.qml
+LowerMainPanel 1.0 LowerMainPanel.qml
